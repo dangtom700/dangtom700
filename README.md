@@ -13,6 +13,7 @@ at the electronics↔control boundary and building toward PLC / industrial autom
 ---
 
 ### Control & Systems
+- **[PEM Fuel Cell Cathode Degradation](https://github.com/dangtom700/Cathode-Degradation-of-PEMFC)** — modelling, optimization & adaptive-MPC control study on a published PEMFC durability dataset: EIS + polarization analysis to ~2300 h, a physics-informed single-cell voltage/degradation model, operating-setpoint optimization (fmincon/GA), and an adaptive-MPC fuel-cell/battery controller in Simulink (MISO state-of-charge; MIMO adding temperature and degradation-rate penalties). *(MSE 422/426; simulation study on a third-party dataset.)*
 - **[Marine Control Sandbox](https://github.com/dangtom700/Tug-Boat-Game)** — real-time multi-tugboat simulator on a physically-grounded plant; implemented and benchmarked 16 controllers (PID, LQR, SMC, MPC, fuzzy, neural, behaviour-cloning) in shadow-mode.
 - **[Discrete-Time Controller Toolbox](https://github.com/dangtom700/Controller-Toolbox)** — a personal C++20 library I built to learn control implementation end to end: a broad set of controllers and estimators behind one interface with Python bindings, checked against textbook and paper results. A study project and an experiment in AI-assisted development — not production or adopted software (MATLAB/Simulink is still the real tool here).
 
